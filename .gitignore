@@ -1,0 +1,9 @@
+cat > .gitignore <<'EOF'
+.DS_Store
+__MACOSX/
+.env
+.env.*
+*.log
+*.zip
+node_modules/
+EOF
